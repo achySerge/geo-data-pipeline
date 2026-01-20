@@ -1,0 +1,23 @@
+# Rust/Cargo
+target/
+**/*.rs.bk
+
+# Build et artefacts
+*.exe
+*.ddl
+*.so
+*.dylib
+
+# Logs et temps
+*.log
+*.tmp
+*.swp
+
+# IDE/Text editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
